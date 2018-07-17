@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
 
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://github.com/snowballrandom/RGB-Color-Game/blob/master/style.css">
 
 </head>
 
