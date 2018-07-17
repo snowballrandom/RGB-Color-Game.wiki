@@ -4,7 +4,44 @@
     <meta charset="UTF-8">
 
 
-    <link rel="stylesheet" href="https://github.com/snowballrandom/RGB-Color-Game/blob/master/style.css">
+<style>
+/* Stylesheet */
+body, * {
+    margin: 0;
+}
+body{
+    background-color: #232323;
+}
+h1{
+    color: #fff;
+}
+#container{
+    max-width:600px;
+    margin:0 auto;
+}
+
+.square{
+    width:30%;
+    background: purple;
+    padding-bottom: 30%;
+    float:left;
+    margin:1.66%;
+    border-radius: 15px;
+}
+
+#stripe{
+    background-color: #fff;
+    height: 30px;
+    text-align: center;
+}
+
+#stripe span{
+    color: #1b1e21;
+}
+.selected{
+    background-color: blue;
+}
+</style>
 
 </head>
 
